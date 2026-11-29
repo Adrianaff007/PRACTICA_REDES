@@ -934,10 +934,10 @@ PlayerSettings:
   apiCompatibilityLevel: 6
   activeInputHandler: 0
   windowsGamepadBackendHint: 0
-  cloudProjectId: d8066bf2-95ab-4fbc-8a48-0be54deeb063
+  cloudProjectId: 98598aa8-2463-487b-a60e-a7ce08f38074
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
-  projectName: fusion-quiz-network-2.0.5
+  projectName: Quiz Network
   organizationId: aff1024
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
