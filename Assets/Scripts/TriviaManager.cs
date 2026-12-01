@@ -252,6 +252,7 @@ public class TriviaManager : NetworkBehaviour, IStateAuthorityChanged
         }
     }
     private string _winnerName = null;
+    private bool _statsSaved;   // evita guardar dos veces la misma partida
 
     private void OnEnable() => LocalizationSettings.SelectedLocaleChanged += OnLocaleChanged;
     private void OnDisable() => LocalizationSettings.SelectedLocaleChanged -= OnLocaleChanged;
@@ -355,6 +356,7 @@ public class TriviaManager : NetworkBehaviour, IStateAuthorityChanged
         // If showin an answer, we show which players got the question correct and increase their score.
         if (GameState == TriviaGameState.Intro || GameState == TriviaGameState.NewRound)
         {
+            _statsSaved = false;
             // Resets the score for the player
             TriviaPlayer.LocalPlayer.Score = 0;
 
@@ -418,6 +420,12 @@ public class TriviaManager : NetworkBehaviour, IStateAuthorityChanged
         TriviaPlayer.LocalPlayer.Expression = localOnPodium
             ? TriviaPlayer.AvatarExpressions.Happy_CorrectAnswer
             : TriviaPlayer.AvatarExpressions.Angry_WrongAnswer;
+        //cada ckiente guarda sus propios datos
+        if (!_statsSaved)
+        {
+            _statsSaved = true;
+            _ = PlayerDataService.RegisterGameAsync(TriviaPlayer.LocalPlayer.Score);
+        }
     }
 
     private void OnGameStateShowAnswer()

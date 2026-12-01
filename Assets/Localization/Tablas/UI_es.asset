@@ -110,6 +110,30 @@ MonoBehaviour:
     m_Metadata:
       m_Items:
       - rid: 6307355317475213341
+  - m_Id: 7263482720350208
+    m_Localized: "Escribe usuario y contrase\xF1a"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7263628065566720
+    m_Localized: Ese usuario ya existe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7263676325228544
+    m_Localized: "Usuario o contrase\xF1a no cumplen los requisitos"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7263727625760768
+    m_Localized: "Usuario o contrase\xF1a incorrectos"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7263783296757760
+    m_Localized: "Error de conexi\xF3n, int\xE9ntalo de nuevo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7263827685076992
+    m_Localized: 'Partidas: {0} | Mejor: {1} | Total: {2}'
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds:

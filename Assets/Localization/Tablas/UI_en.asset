@@ -108,6 +108,30 @@ MonoBehaviour:
     m_Metadata:
       m_Items:
       - rid: 6307355317475213340
+  - m_Id: 7263482720350208
+    m_Localized: Enter username and password
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7263628065566720
+    m_Localized: That username already exists
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7263676325228544
+    m_Localized: Username or password does not meet the requirements
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7263727625760768
+    m_Localized: Incorrect username or password
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7263783296757760
+    m_Localized: Connection error, please try again
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7263827685076992
+    m_Localized: 'Games: {0} | Best: {1} | Total: {2} '
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds:

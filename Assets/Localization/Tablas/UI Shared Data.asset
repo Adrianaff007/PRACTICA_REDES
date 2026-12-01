@@ -99,6 +99,30 @@ MonoBehaviour:
     m_Key: err_room_missing
     m_Metadata:
       m_Items: []
+  - m_Id: 7263482720350208
+    m_Key: err_auth_empty
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7263628065566720
+    m_Key: err_auth_exists
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7263676325228544
+    m_Key: err_auth_weak
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7263727625760768
+    m_Key: err_auth_wrong
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7263783296757760
+    m_Key: err_auth_network
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7263827685076992
+    m_Key: stats_label
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:
