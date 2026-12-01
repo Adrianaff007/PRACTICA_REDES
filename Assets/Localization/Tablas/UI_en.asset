@@ -132,6 +132,15 @@ MonoBehaviour:
     m_Localized: 'Games: {0} | Best: {1} | Total: {2} '
     m_Metadata:
       m_Items: []
+  - m_Id: 7265048600834048
+    m_Localized: '3-16 characters. Password: 8-30 with uppercase, lowercase, number,
+      and symbol'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7265269019897856
+    m_Localized: Log In
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds:

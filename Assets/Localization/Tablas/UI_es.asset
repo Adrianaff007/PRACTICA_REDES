@@ -134,6 +134,15 @@ MonoBehaviour:
     m_Localized: 'Partidas: {0} | Mejor: {1} | Total: {2}'
     m_Metadata:
       m_Items: []
+  - m_Id: 7265048600834048
+    m_Localized: "Usuario: 3-16 caracteres. Contrase\xF1a: 8-30 con may\xFAscula,
+      min\xFAscula, n\xFAmero y s\xEDmbolo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7265269019897856
+    m_Localized: Iniciar Sesion
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds:
