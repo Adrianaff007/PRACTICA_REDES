@@ -61,67 +61,67 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\POpusCodec\Enums\SamplingRate.cs" />
-    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\POpusCodec\Enums\Bandwidth.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Platforms\UWP\Audio.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\POpusCodec\Enums\Complexity.cs" />
+    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\RawCodec.cs" />
+    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Platforms\Windows\DeviceEnumerator.cs" />
+    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\ObjectPool.cs" />
+    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\POpusCodec\OpusWrapper.cs" />
+    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\LoadBalancingTransport.cs" />
+    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\POpusCodec\OpusException.cs" />
+    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\OpusCodec.cs" />
+    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\Framer.cs" />
+    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Platforms\Apple\iOSAudioSession.cs" />
+    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\AudioOut.cs" />
+    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\VoiceClient.cs" />
+    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\PhotonTransport.cs" />
+    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\ObjectFactory.cs" />
+    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Platforms\UWP\CaptureDevice.cs" />
+    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\WebRTCAudioProcessor.cs" />
+    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Platforms\Unity\UnityAudioOut.cs" />
+    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Platforms\Unity\Android\UnityAndroidAudioInAEC.cs" />
+    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Platforms\Apple\iOSAudioInReader.cs" />
+    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\LoadBalancingTransport2.cs" />
+    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\POpusCodec\Enums\Bandwidth.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\AudioSyncBuffer.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Platforms\Unity\AudioClipWrapper.cs" />
-    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\RawCodec.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\Platform.cs" />
-    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Platforms\Windows\DeviceEnumerator.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Platforms\Windows\WindowsAudioIn.cs" />
-    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\ObjectPool.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\Device.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\POpusCodec\OpusDecoder.cs" />
-    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\POpusCodec\OpusWrapper.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\POpusCodec\Enums\OpusCtlGetRequest.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Platforms\Apple\MacOSAudioInPusher.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Platforms\Unity\DeviceEnumerator.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Platforms\Unity\WebGL\WebAudioAudioOut.cs" />
-    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\LoadBalancingTransport.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\VoiceCodec.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Platforms\Unity\WebGL\WebAudioMicIn.cs" />
-    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\POpusCodec\OpusException.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\FrameBuffer.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\VoiceAudio.cs" />
-    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\OpusCodec.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Platforms\Apple\MacOSAudioInReader.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Platforms\Unity\AudioOutCapture.cs" />
-    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\Framer.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\POpusCodec\Enums\OpusCtlSetRequest.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\POpusCodec\Enums\Channels.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\POpusCodec\Enums\Delay.cs" />
-    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Platforms\Apple\iOSAudioSession.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\POpusCodec\Enums\OpusApplicationType.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\VoiceInfo.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\POpusCodec\Enums\ForceChannels.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\VoiceSourceAdapter.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Platforms\Apple\iOSAudioInChangeNotifier.cs" />
-    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\AudioOut.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\VoiceFramed.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Platforms\Unity\UnityMicrophone.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\POpusCodec\Enums\SignalHint.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\AudioGen.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Platforms\Apple\MacOSAudioInChangeNotifier.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Platforms\Unity\MicWrapper.cs" />
-    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\VoiceClient.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\POpusCodec\OpusEncoder.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Platforms\Unity\Common.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Platforms\Apple\iOSAudioInPusher.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\AudioUtil.cs" />
-    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\PhotonTransport.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\Util.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\Voice.cs" />
-    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\ObjectFactory.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Platforms\Unity\MicWrapperPusher.cs" />
-    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Platforms\UWP\CaptureDevice.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Platforms\Unity\Logger.cs" />
-    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\WebRTCAudioProcessor.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Core\POpusCodec\Enums\OpusStatusCode.cs" />
-    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Platforms\Unity\UnityAudioOut.cs" />
-    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Platforms\Unity\Android\UnityAndroidAudioInAEC.cs" />
-    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Platforms\Apple\iOSAudioInReader.cs" />
-    <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\LoadBalancingTransport2.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Platforms\Unity\WebGL\WebDeviceEnumerator.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\PhotonVoiceApi\Platforms\Apple\MacOSDeviceEnumerator.cs" />
   </ItemGroup>
@@ -573,10 +573,6 @@
     </Reference>
     <Reference Include="Fusion.Realtime">
       <HintPath>Assets\Photon\Fusion\Assemblies\Fusion.Realtime.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Newtonsoft.Json">
-      <HintPath>Library\PackageCache\com.unity.nuget.newtonsoft-json@3.2.1\Runtime\Newtonsoft.Json.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="UnityEditor.iOS.Extensions.Xcode">

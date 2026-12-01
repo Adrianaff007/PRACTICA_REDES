@@ -60,8 +60,8 @@
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\2022.3.16f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.Properties.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Assets\Photon\PhotonVoice\Code\Fusion\VoiceNetworkObject.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\Code\Fusion\FusionVoiceClient.cs" />
+    <Compile Include="Assets\Photon\PhotonVoice\Code\Fusion\VoiceNetworkObject.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Assets\Photon\PhotonVoice\Code\Fusion\PhotonVoice.Fusion.asmdef" />
@@ -445,10 +445,6 @@
     </Reference>
     <Reference Include="Fusion.Realtime">
       <HintPath>Assets\Photon\Fusion\Assemblies\Fusion.Realtime.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Newtonsoft.Json">
-      <HintPath>Library\PackageCache\com.unity.nuget.newtonsoft-json@3.2.1\Runtime\Newtonsoft.Json.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="UnityEditor.iOS.Extensions.Xcode">

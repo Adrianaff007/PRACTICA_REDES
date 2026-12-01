@@ -200,8 +200,6 @@
     },
     "com.unity.nuget.newtonsoft-json": {
       "version": "3.2.1",
-<<<<<<< HEAD
-=======
       "depth": 1,
       "source": "registry",
       "dependencies": {},
@@ -209,13 +207,11 @@
     },
     "com.unity.scriptablebuildpipeline": {
       "version": "1.21.21",
->>>>>>> main
       "depth": 2,
       "source": "registry",
       "dependencies": {},
       "url": "https://packages.unity.com"
     },
-<<<<<<< HEAD
     "com.unity.services.authentication": {
       "version": "3.3.1",
       "depth": 1,
@@ -249,8 +245,6 @@
       },
       "url": "https://packages.unity.com"
     },
-=======
->>>>>>> main
     "com.unity.sysroot": {
       "version": "2.0.10",
       "depth": 1,

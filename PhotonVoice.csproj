@@ -60,29 +60,29 @@
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\2022.3.16f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.Properties.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Assets\Photon\PhotonVoice\Code\UtilityScripts\MicrophonePermission.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\Code\VoiceComponent.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\Code\AudioChangesHandler.cs" />
+    <Compile Include="Assets\Photon\PhotonVoice\Code\Speaker.cs" />
+    <Compile Include="Assets\Photon\PhotonVoice\Code\UtilityScripts\PhotonVoiceLagSimulationGui.cs" />
+    <Compile Include="Assets\Photon\PhotonVoice\Code\UtilityScripts\SaveIncomingStreamToFile.cs" />
+    <Compile Include="Assets\Photon\PhotonVoice\Code\UtilityScripts\PhotonVoiceStatsGui.cs" />
+    <Compile Include="Assets\Photon\PhotonVoice\Code\UtilityScripts\MicAmplifier\MicAmplifierShort.cs" />
+    <Compile Include="Assets\Photon\PhotonVoice\Code\UtilityScripts\MicAmplifier\MicAmplifier.cs" />
+    <Compile Include="Assets\Photon\PhotonVoice\Code\WebRtcAudioDsp.cs" />
+    <Compile Include="Assets\Photon\PhotonVoice\Code\UnityVoiceClient.cs" />
+    <Compile Include="Assets\Photon\PhotonVoice\Code\VoiceFollowClient.cs" />
+    <Compile Include="Assets\Photon\PhotonVoice\Code\UtilityScripts\MicrophonePermission.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\Code\PhotonAppSettings.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\Code\RemoteVoiceLink.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\Code\UtilityScripts\WaveWriter.cs" />
-    <Compile Include="Assets\Photon\PhotonVoice\Code\Speaker.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\Code\Recorder.cs" />
-    <Compile Include="Assets\Photon\PhotonVoice\Code\UtilityScripts\PhotonVoiceLagSimulationGui.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\Code\RecorderPreset.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\Code\UtilityScripts\MicAmplifier\MicAmplifierFloat.cs" />
-    <Compile Include="Assets\Photon\PhotonVoice\Code\UtilityScripts\SaveIncomingStreamToFile.cs" />
-    <Compile Include="Assets\Photon\PhotonVoice\Code\UtilityScripts\PhotonVoiceStatsGui.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\Code\UtilityScripts\ConnectAndJoin.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\Code\UtilityScripts\TestTone.cs" />
-    <Compile Include="Assets\Photon\PhotonVoice\Code\UtilityScripts\MicAmplifier\MicAmplifierShort.cs" />
-    <Compile Include="Assets\Photon\PhotonVoice\Code\UtilityScripts\MicAmplifier\MicAmplifier.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\Code\SpeakerAudioFilterRead.cs" />
-    <Compile Include="Assets\Photon\PhotonVoice\Code\WebRtcAudioDsp.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\Code\VoiceLogger.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\Code\UtilityScripts\SaveOutgoingStreamToFile.cs" />
-    <Compile Include="Assets\Photon\PhotonVoice\Code\UnityVoiceClient.cs" />
-    <Compile Include="Assets\Photon\PhotonVoice\Code\VoiceFollowClient.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Assets\Photon\PhotonVoice\Code\PhotonVoice.asmdef" />
@@ -530,10 +530,6 @@
     </Reference>
     <Reference Include="Fusion.Realtime">
       <HintPath>Assets\Photon\Fusion\Assemblies\Fusion.Realtime.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Newtonsoft.Json">
-      <HintPath>Library\PackageCache\com.unity.nuget.newtonsoft-json@3.2.1\Runtime\Newtonsoft.Json.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="UnityEditor.iOS.Extensions.Xcode">

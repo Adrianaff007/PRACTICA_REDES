@@ -61,27 +61,27 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\Photon\Fusion\Runtime\Statistics\FusionStatsConfig.cs" />
+    <Compile Include="Assets\Photon\Fusion\Runtime\Statistics\FusionNetworkObjectStatsGraphCombine.cs" />
+    <Compile Include="Assets\Photon\Fusion\Runtime\Utilities\RunnerVisibility\RunnerVisibilityLinksRoot.cs" />
+    <Compile Include="Assets\Photon\Fusion\Runtime\Statistics\FusionStatistics.cs" />
+    <Compile Include="Assets\Photon\Fusion\Runtime\FusionBootstrap.cs" />
+    <Compile Include="Assets\Photon\Fusion\Runtime\Utilities\RunnerVisibility\RunnerLagCompensationGizmos.cs" />
+    <Compile Include="Assets\Photon\Fusion\Runtime\Statistics\FusionStatsWorldAnchor.cs" />
+    <Compile Include="Assets\Photon\Fusion\Runtime\NetworkObjectProviderDefault.cs" />
+    <Compile Include="Assets\Photon\Fusion\Runtime\Utilities\RunnerVisibility\RunnerAOIGizmos.cs" />
+    <Compile Include="Assets\Photon\Fusion\Runtime\NetworkCharacterController.cs" />
     <Compile Include="Assets\Photon\Fusion\Runtime\Utilities\RunnerVisibility\EnableOnSingleRunner.cs" />
     <Compile Include="Assets\Photon\Fusion\Runtime\Utilities\RunnerVisibility\RunnerVisibilityLink.cs" />
-    <Compile Include="Assets\Photon\Fusion\Runtime\Statistics\FusionNetworkObjectStatsGraphCombine.cs" />
     <Compile Include="Assets\Photon\Fusion\Runtime\Statistics\FusionStatsPanelHeader.cs" />
-    <Compile Include="Assets\Photon\Fusion\Runtime\Utilities\RunnerVisibility\RunnerVisibilityLinksRoot.cs" />
     <Compile Include="Assets\Photon\Fusion\Runtime\Utilities\RunnerVisibility\RunnerEnableVisibility.cs" />
-    <Compile Include="Assets\Photon\Fusion\Runtime\Statistics\FusionStatistics.cs" />
     <Compile Include="Assets\Photon\Fusion\Runtime\FusionAddressablePrefabsPreloader.cs" />
-    <Compile Include="Assets\Photon\Fusion\Runtime\FusionBootstrap.cs" />
     <Compile Include="Assets\Photon\Fusion\Runtime\Fusion.Unity.cs" />
-    <Compile Include="Assets\Photon\Fusion\Runtime\Utilities\RunnerVisibility\RunnerLagCompensationGizmos.cs" />
     <Compile Include="Assets\Photon\Fusion\Runtime\Fusion.Unity.AssemblyAttributes.cs" />
     <Compile Include="Assets\Photon\Fusion\Runtime\Statistics\FusionStatsGraphDefault.cs" />
     <Compile Include="Assets\Photon\Fusion\Runtime\Statistics\FusionNetworkObjectStatistics.cs" />
-    <Compile Include="Assets\Photon\Fusion\Runtime\Statistics\FusionStatsWorldAnchor.cs" />
     <Compile Include="Assets\Photon\Fusion\Runtime\NetworkSceneManagerDefault.cs" />
     <Compile Include="Assets\Photon\Fusion\Runtime\FusionBootstrapDebugGUI.cs" />
-    <Compile Include="Assets\Photon\Fusion\Runtime\NetworkObjectProviderDefault.cs" />
-    <Compile Include="Assets\Photon\Fusion\Runtime\Utilities\RunnerVisibility\RunnerAOIGizmos.cs" />
     <Compile Include="Assets\Photon\Fusion\Runtime\Statistics\FusionStatsCanvas.cs" />
-    <Compile Include="Assets\Photon\Fusion\Runtime\NetworkCharacterController.cs" />
     <Compile Include="Assets\Photon\Fusion\Runtime\FusionBasicBillboard.cs" />
     <Compile Include="Assets\Photon\Fusion\Runtime\Statistics\FusionNetworkObjectStatsGraph.cs" />
   </ItemGroup>
@@ -534,10 +534,6 @@
     </Reference>
     <Reference Include="Fusion.Realtime">
       <HintPath>Assets\Photon\Fusion\Assemblies\Fusion.Realtime.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Newtonsoft.Json">
-      <HintPath>Library\PackageCache\com.unity.nuget.newtonsoft-json@3.2.1\Runtime\Newtonsoft.Json.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="UnityEditor.iOS.Extensions.Xcode">

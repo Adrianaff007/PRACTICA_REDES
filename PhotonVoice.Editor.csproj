@@ -61,10 +61,10 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\Photon\PhotonVoice\Code\Editor\SpeakerEditor.cs" />
-    <Compile Include="Assets\Photon\PhotonVoice\Code\Editor\UnityVoiceClientEditor.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\Code\Editor\RecorderEditor.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\Code\Editor\PhotonVoiceEditorUtils.cs" />
     <Compile Include="Assets\Photon\PhotonVoice\Code\Editor\WebRtcAudioDspEditor.cs" />
+    <Compile Include="Assets\Photon\PhotonVoice\Code\Editor\UnityVoiceClientEditor.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Assets\Photon\PhotonVoice\Code\Editor\PhotonVoice.Editor.asmdef" />
@@ -516,10 +516,6 @@
     </Reference>
     <Reference Include="Fusion.Realtime">
       <HintPath>Assets\Photon\Fusion\Assemblies\Fusion.Realtime.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Newtonsoft.Json">
-      <HintPath>Library\PackageCache\com.unity.nuget.newtonsoft-json@3.2.1\Runtime\Newtonsoft.Json.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="nunit.framework">
